@@ -1,0 +1,62 @@
+{
+  "network": "Sincere Network",
+  "label": "From our family of services",
+  "ads": [
+    {
+      "id": "sincere-online-counselling",
+      "active": true,
+      "weight": 3,
+      "advertiser": "Sincere Counselling",
+      "title": "Faith-based counselling, online",
+      "text": "Individual, couples, youth and family sessions via Zoom. Men are matched with a male counsellor, women with a female counsellor.",
+      "cta": "Book a session",
+      "url": "https://sincerecounselling.com.au/online-counselling/",
+      "image": "",
+      "accent": "#2F6F6A",
+      "start": "",
+      "end": ""
+    },
+    {
+      "id": "alikhlaas-one-on-one",
+      "active": true,
+      "weight": 3,
+      "advertiser": "Al Ikhlaas Academy",
+      "title": "One-on-one Qur'an, Arabic & Islamic Studies",
+      "text": "Personal online lessons with a dedicated teacher. Students from age 6.",
+      "cta": "Enrol your child",
+      "url": "https://alikhlaasacademy.com.au/",
+      "image": "",
+      "accent": "#1B2A4A",
+      "start": "",
+      "end": ""
+    },
+    {
+      "id": "alikhlaas-small-groups",
+      "active": true,
+      "weight": 1,
+      "advertiser": "Al Ikhlaas Academy",
+      "title": "Learn together in small online groups",
+      "text": "Qur'an, Arabic and Islamic Studies in small groups, taught online.",
+      "cta": "See group classes",
+      "url": "https://alikhlaasacademy.com.au/",
+      "image": "",
+      "accent": "#B08A3E",
+      "start": "",
+      "end": ""
+    },
+    {
+      "id": "youtube-reminders",
+      "active": false,
+      "weight": 2,
+      "advertiser": "Ustādh Wasim Tarsissi",
+      "title": "Weekly reminders from the Qur'an and Sunnah",
+      "text": "Short lessons and reflections on YouTube.",
+      "cta": "Watch on YouTube",
+      "url": "https://www.youtube.com/",
+      "image": "",
+      "accent": "#8B1E1E",
+      "start": "",
+      "end": ""
+    }
+  ]
+}
